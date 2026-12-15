@@ -1,0 +1,21 @@
+services:
+  phollery:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: phollery:local
+    container_name: phollery
+    restart: unless-stopped
+    environment:
+      - NODE_ENV=production
+      - HOST=0.0.0.0
+      - PORT=3000
+    networks:
+      proxy-net:
+        aliases:
+          - phollery
+
+networks:
+  proxy-net:
+    external: true
+    name: proxy-net
