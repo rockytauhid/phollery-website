@@ -3,6 +3,7 @@ import { createFileRoute } from "@tanstack/react-router";
 import { Hero, HowItWorks, Showcase } from "@/components/site/HeroAndShowcase";
 import { Compatibility, Faq, FinalCta, PrivacySection } from "@/components/site/PrivacyCompatFaq";
 import { Features, Pricing, Sources } from "@/components/site/SourcesFeaturesPricing";
+import { SITE } from "@/lib/site-config";
 
 const title = "Phollery — your own photos as an Android TV screensaver";
 const description =
@@ -33,7 +34,7 @@ export const Route = createFileRoute("/")({
           applicationCategory: "MultimediaApplication",
           operatingSystem: "Android TV 8.0 and newer",
           description,
-          author: { "@type": "Person", name: "Rocky Adam Tauhid" },
+          author: { "@type": "Person", name: SITE.developer },
         }),
       },
     ],

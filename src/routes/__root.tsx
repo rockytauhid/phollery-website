@@ -13,6 +13,7 @@ import { type ReactNode } from "react";
 import appCss from "../styles.css?url";
 import { SiteHeader } from "../components/site/SiteHeader";
 import { SiteFooter } from "../components/site/SiteFooter";
+import { SITE } from "../lib/site-config";
 
 function NotFoundComponent() {
   return (
@@ -84,7 +85,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
         content:
           "Phollery shows your own photos on Android TV as a gallery, slideshow and screensaver, from USB, your home network or cloud storage.",
       },
-      { name: "author", content: "Rocky Adam Tauhid" },
+      { name: "author", content: SITE.developer },
       { name: "theme-color", content: "#0e1120" },
       { property: "og:site_name", content: "Phollery" },
       { property: "og:title", content: "Phollery — photo gallery and screensaver for Android TV" },

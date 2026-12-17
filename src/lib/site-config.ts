@@ -19,8 +19,8 @@ export const SITE: SiteConfig = {
   name: "Phollery",
   packageId: "com.phollery.tv",
   playUrl: null,
-  supportEmail: "rockytauhid@gmail.com",
-  developer: "Rocky Adam Tauhid",
+  supportEmail: "phollery@rockytauhid.dev",
+  developer: "Rocky Tauhid",
   copyrightYear: 2026,
   privacyEffectiveDate: null,
 };
