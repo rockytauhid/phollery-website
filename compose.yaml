@@ -3,7 +3,7 @@ services:
     build:
       context: .
       dockerfile: Dockerfile
-    image: phollery:local
+    image: phollery-site:local
     container_name: phollery
     restart: unless-stopped
     environment:
@@ -13,7 +13,7 @@ services:
     networks:
       proxy-net:
         aliases:
-          - phollery
+          - phollery-site
 
 networks:
   proxy-net:
